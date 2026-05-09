@@ -25,3 +25,5 @@ To evaluate the agent, I simulated the public conversation traces.
 * **Addressing the Turn Limit**: To satisfy the hard evaluator 8-turn cap, the logic prioritizes rapid convergence. The prompt forces the LLM to "commit" by turn 3 or 4 if basic parameters are met, avoiding recursive clarification loops.
 
 **What didn't work:** Pure vector embeddings (like `text-embedding-3-small`) struggled slightly with exact matches for niche technical tests (e.g. ".NET WCF (New)") compared to TF-IDF n-grams which heavily favored exact token overlap. Hence, the switch to lightweight TF-IDF logic.
+
+**Use of AI Tools:** I leveraged an AI coding assistant to quickly scaffold the boilerplate FastAPI schema constraints, generate Dockerfile configurations, and help rapidly iterate on the `scikit-learn` TF-IDF parameter tuning during evaluation. Architecture design and state-machine logic were crafted manually.
